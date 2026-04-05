@@ -1,0 +1,12 @@
+{
+  "recommendations": [
+    "fwcd.kotlin-language",
+    "redhat.java",
+    "redhat.vscode-gradle",
+    "esbenp.prettier-vscode",
+    "EditorConfig.EditorConfig",
+    "GitHub.copilot",
+    "ms-android-studio-tools.android-studio-build-tools",
+    "github.vscode-github-actions"
+  ]
+}

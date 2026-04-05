@@ -1,0 +1,74 @@
+{
+  // Editor settings
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.insertSpaces": true,
+  "editor.tabSize": 2,
+  "editor.trimAutoWhitespace": true,
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "explicit",
+    "source.fixAll": "explicit"
+  },
+
+  // Kotlin/Gradle settings
+  "[kotlin]": {
+    "editor.defaultFormatter": "fwcd.kotlin-language"
+  },
+  "kotlin.linter": "ktlint",
+  "kotlin.languageServer.enabled": true,
+  "kotlin.snippetAutoIndent": true,
+
+  // Gradle settings
+  "[gradle]": {
+    "editor.defaultFormatter": "naco-siren.gradle-language",
+    "editor.formatOnSave": true
+  },
+
+  // JSON settings
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  },
+
+  // YAML settings (for workflow files)
+  "[yaml]": {
+    "editor.insertSpaces": true,
+    "editor.tabSize": 2,
+    "editor.formatOnSave": true
+  },
+
+  // Java settings
+  "[java]": {
+    "editor.defaultFormatter": "redhat.java",
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.organizeImports": "explicit"
+    }
+  },
+
+  // Android settings
+  "[xml]": {
+    "editor.formatOnSave": true
+  },
+  "android.lintOnSave": true,
+  "android.showBuildVariantsForTests": true,
+
+  // Search settings
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/build": true,
+    "**/.gradle": true,
+    "**/.*": true
+  },
+
+  // Files settings
+  "files.exclude": {
+    "**/.gradle": true,
+    "**/build": true,
+    "**/.DS_Store": true
+  },
+  "files.associations": {
+    "*.gradle.kts": "kotlin",
+    ".editorconfig": "properties"
+  }
+}
