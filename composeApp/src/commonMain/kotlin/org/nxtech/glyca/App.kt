@@ -22,7 +22,7 @@ import glyca.composeapp.generated.resources.compose_multiplatform
 @Composable
 @Preview
 fun App() {
-    MaterialTheme {
+    GlycaTheme {
         var showContent by remember { mutableStateOf(false) }
         Column(
             modifier = Modifier
